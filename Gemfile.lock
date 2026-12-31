@@ -174,8 +174,5 @@ DEPENDENCIES
   logger
   tzinfo-data
 
-RUBY VERSION
-   ruby 4.0.2p0
-
 BUNDLED WITH
    2.6.2
