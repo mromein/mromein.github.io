@@ -18,7 +18,9 @@
   var pixiTag = document.getElementById("pixi-script");
 
   function pad(n){ return (n < 10 ? "0" : "") + n; }
-  function clipUrl(n){ return root + pad(n) + "-1080.mp4"; }
+  // Phones get the 720p encodes (about a third of the bytes); everything else keeps 1080p.
+  var size = window.matchMedia && window.matchMedia("(max-width: 767px)").matches ? "-720" : "-1080";
+  function clipUrl(n){ return root + pad(n) + size + ".mp4"; }
   function posterUrl(n){ return root + pad(n) + "-poster.jpg"; }
 
   var order = [];

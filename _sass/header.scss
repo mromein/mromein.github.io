@@ -119,6 +119,9 @@ $cubic: cubic-bezier(0.4, 0.01, 0.165, 0.99);
   left: 0;
   max-height: 2000px;
   height: 100vh;
+  // Phones: 100vh includes the area under the browser toolbar, which hides the end of the list.
+  // dvh is the visible height; the line above is the fallback for older browsers.
+  height: 100dvh;
   overflow-y: scroll;
   -webkit-overflow-scrolling: touch; //adds physics on scroll
   opacity: 1;
@@ -142,6 +145,7 @@ $cubic: cubic-bezier(0.4, 0.01, 0.165, 0.99);
 .menu {
   text-align: center;
   margin: 0 auto;
+  padding-bottom: 60px; // room for the last item to clear the toolbar and the scroll arrow
 
   h2 {
     max-width: 250px;

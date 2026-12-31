@@ -36,8 +36,6 @@ exclude:
   - docs  # design specs and plans, not site content
   - bin  # asset build scripts
   - md
-  - package.json
-  - clearCache.js
 
 plugins:
   - jekyll-sitemap  # Plugins to use (e.g., jekyll-sitemap)
