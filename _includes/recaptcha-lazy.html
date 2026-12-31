@@ -1,0 +1,19 @@
+<script>
+  // Loads Google reCAPTCHA only once someone touches the signup form, not on every page view.
+  (function(){
+    var form = document.getElementById('newsletter-form');
+    if (!form) return;
+    var loaded = false;
+    function load(){
+      if (loaded) return;
+      loaded = true;
+      var s = document.createElement('script');
+      s.src = 'https://www.google.com/recaptcha/api.js';
+      s.async = true;
+      document.head.appendChild(s);
+    }
+    ['focusin', 'pointerdown', 'input', 'submit'].forEach(function(type){
+      form.addEventListener(type, load, true);
+    });
+  })();
+</script>

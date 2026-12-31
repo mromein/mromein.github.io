@@ -1,0 +1,23 @@
+---
+layout: null
+permalink: /404.html
+title: "Page not found"
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+{% capture style %}{% include info.scss %}{% endcapture %}
+{% include head.html %}
+<body>
+  {% include header.html %}
+<main class="index">
+  <section class="row">
+    <div class="rail"><h1><u>404</u></h1></div>
+    <div class="col">
+      <p>There is no page at this address. It may have moved, or the link may be mistyped.</p>
+      <p><br><u><a href="{{ site.url }}/">Home</a></u> &nbsp;·&nbsp; <u><a href="{{ site.url }}/info">Info</a></u> &nbsp;·&nbsp; or pick from projects, design and experiments above.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

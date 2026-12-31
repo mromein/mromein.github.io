@@ -6,32 +6,24 @@
   <meta name="description" content="{{ meta_description | escape }}" />
   <meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="{{ site.title }} | {{ page.title }}" />
+  {% capture share_title %}{{ site.title }}{% if page.title and page.layout != "home" %} | {{ page.title }}{% endif %}{% endcapture %}
+  {% if page.layout == "project" and page.root %}{% capture share_image %}{{ page.root | append: "preview-1600.jpg" | absolute_url }}{% endcapture %}
+  {% elsif page.preview %}{% capture share_image %}{{ page.preview | absolute_url }}{% endcapture %}
+  {% else %}{% capture share_image %}{{ site.logo | absolute_url }}{% endcapture %}{% endif %}
+  <meta property="og:title" content="{{ share_title | escape }}" />
   <meta property="og:description" content="{{ meta_description | escape }}" />
-  <meta property="og:image" content="{{ site.logo | prepend: site.url }}" />
-  <title>{{ site.title }}{% if page.title %} | {{ page.title }}{% endif %}</title>
-  <link rel="apple-touch-icon" sizes="57x57" href="{{ site.url }}/assets/favicon/apple-icon-57x57.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="{{ site.url }}/assets/favicon/apple-icon-60x60.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="{{ site.url }}/assets/favicon/apple-icon-72x72.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="{{ site.url }}/assets/favicon/apple-icon-76x76.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="{{ site.url }}/assets/favicon/apple-icon-114x114.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="{{ site.url }}/assets/favicon/apple-icon-120x120.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="{{ site.url }}/assets/favicon/apple-icon-144x144.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="{{ site.url }}/assets/favicon/apple-icon-152x152.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="{{ site.url }}/assets/favicon/apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192"  href="{{ site.url }}/assets/favicon/android-icon-192x192.png">
+  <meta property="og:image" content="{{ share_image | strip }}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>{{ share_title | escape }}</title>
   <link rel="icon" type="image/png" sizes="32x32" href="{{ site.url }}/assets/favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="{{ site.url }}/assets/favicon/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="{{ site.url }}/assets/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="{{ site.url }}/assets/favicon/android-icon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ site.url }}/assets/favicon/apple-icon-180x180.png">
   <link rel="manifest" href="{{ site.url }}/assets/favicon/manifest.json">
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="{{ site.url }}/assets/favicon/ms-icon-144x144.png">
   <meta name="theme-color" content="#ffffff">
   {% if page.layout == "home" %}
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-  <script defer id="pixi-script" src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/4.7.0/pixi.min.js"></script>
+  <script defer id="pixi-script" src="{{ 'assets/js/pixi-4.7.0.min.js' | absolute_url }}"></script>
   {% endif %}
-  <link rel="preload" href="{{ 'assets/fonts/favorit-regular.woff' | absolute_url }}" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="{{ 'assets/fonts/favorit-regular.woff2' | absolute_url }}" as="font" type="font/woff2" crossorigin>
   {% if page.layout == "project" %}
   <link rel="preload" as="image" href="{{ page.root | absolute_url }}preview-1600.jpg" media="(max-width: 1023px)">
   <link rel="preload" as="image" href="{{ page.root | absolute_url }}preview-2400.jpg" media="(min-width: 1024px)">
@@ -39,7 +31,8 @@
   <style type="text/css">
     @font-face {
       font-family: "favorit";
-      src: url("{{ 'assets/fonts/favorit-regular.woff' | absolute_url }}") format("woff"),
+      src: url("{{ 'assets/fonts/favorit-regular.woff2' | absolute_url }}") format("woff2"),
+           url("{{ 'assets/fonts/favorit-regular.woff' | absolute_url }}") format("woff"),
            url("{{ 'assets/fonts/favorit-regular.otf' | absolute_url }}") format("opentype");
       font-display: swap;
     }

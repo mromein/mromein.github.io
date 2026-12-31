@@ -1,5 +1,7 @@
 ---
-title: Sad Soft Caves — Tickets
+# To point /tickets at a new show, change these two lines.
+show_name: MILKMAN ZERO
+ticket_url: https://theatermitu.ticketspice.com/utr-milkmanzero
 permalink: /tickets/
 layout: null
 sitemap: false
@@ -8,13 +10,13 @@ sitemap: false
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Sad Soft Caves — Tickets</title>
-  <meta http-equiv="refresh" content="0; url=https://theatermitu.ticketspice.com/utr-milkmanzero">
-  <link rel="canonical" href="https://theatermitu.ticketspice.com/utr-milkmanzero">
+  <title>{{ page.show_name }} — Tickets</title>
+  <meta http-equiv="refresh" content="0; url={{ page.ticket_url }}">
+  <link rel="canonical" href="{{ page.ticket_url }}">
   <meta name="robots" content="noindex">
-  <script>window.location.replace("https://theatermitu.ticketspice.com/utr-milkmanzero");</script>
+  <script>window.location.replace({{ page.ticket_url | jsonify }});</script>
 </head>
 <body>
-  <p>Redirecting to tickets… <a href="https://theatermitu.ticketspice.com/utr-milkmanzero">Click here if you are not redirected.</a></p>
+  <p>Redirecting to tickets… <a href="{{ page.ticket_url }}">Click here if you are not redirected.</a></p>
 </body>
 </html>

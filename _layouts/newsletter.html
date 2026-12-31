@@ -41,7 +41,7 @@
       {% endfor %}
     </ul>
     {% endif %}
-    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    {% include recaptcha-lazy.html %}
     <script>
       (function(){
         var form = document.getElementById('newsletter-form');

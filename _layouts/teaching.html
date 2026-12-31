@@ -23,7 +23,7 @@
         <p>{{ course.description }}</p>
         <p><b>University: </b> {{ course.school }}</p>
         <p><b>Years: </b> {{ course.year }}</p>
-        <p><b>Syllabus: </b><u><a href="{{ course.url }}" target="_blank">{{ course.url }}</u></a></p>
+        <p><b>Syllabus: </b><u><a href="{{ course.url }}" target="_blank" rel="noopener">{{ course.url }}</a></u></p>
         <p>----</p>
         {% endfor %}
       </article>

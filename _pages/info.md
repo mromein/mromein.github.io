@@ -25,6 +25,6 @@ honors:
 
 social:
   - email: <a href="mailto:matt.romein@gmail.com">matt.romein@gmail.com</a>
-    instagram: <a target="_blank" href="https://www.instagram.com/header_munging/">@header_munging</a>
-    youtube: <a target="_blank" href="https://www.youtube.com/@matt_romein">@matt_romein</a>
+    instagram: <a target="_blank" rel="noopener" href="https://www.instagram.com/header_munging/">@header_munging</a>
+    youtube: <a target="_blank" rel="noopener" href="https://www.youtube.com/@matt_romein">@matt_romein</a>
 ---
