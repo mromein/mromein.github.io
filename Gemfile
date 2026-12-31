@@ -4,6 +4,7 @@ gem "jekyll", "4.3.4"
 gem "logger"
 gem "csv"
 gem "base64"
+gem "bigdecimal"
 
 # Plugins
 group :jekyll_plugins do
