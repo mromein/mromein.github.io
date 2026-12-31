@@ -33,7 +33,8 @@
   {% endif %}
   <link rel="preload" href="{{ 'assets/fonts/favorit-regular.woff' | absolute_url }}" as="font" type="font/woff" crossorigin>
   {% if page.layout == "project" %}
-  <link rel="preload" as="image" href="{{ page.root | absolute_url }}preview-1600.jpg">
+  <link rel="preload" as="image" href="{{ page.root | absolute_url }}preview-1600.jpg" media="(max-width: 1023px)">
+  <link rel="preload" as="image" href="{{ page.root | absolute_url }}preview-2400.jpg" media="(min-width: 1024px)">
   {% endif %}
   <style type="text/css">
     @font-face {

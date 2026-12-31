@@ -11,11 +11,11 @@ statement: >
 
 show:
   title: MILKMAN ZERO
-  dates: "December 3–13, 2026"
-  venue: "Mitu580, Brooklyn"
-  first_date: 2026-12-03
-  last_date: 2026-12-13
-  tickets: https://matt-romein.com/tickets
+  dates: "January 20–24, 2027"
+  venue: "Under the Radar Festival · Mitu580, Brooklyn"
+  first_date: 2027-01-20
+  last_date: 2027-01-24
+  tickets: https://theatermitu.ticketspice.com/utr-milkmanzero
   logo: /assets/images/newsletter/milkman-zero-logo.png
 
 honors:

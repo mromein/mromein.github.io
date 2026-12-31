@@ -30,8 +30,13 @@ $rule: #333;
   position: absolute;
   top: 0; left: 0;
   width: 100%; height: 100%;
+  // Phones get the 1600px preview, laptops and up the 2400px one (bin/derivatives.sh writes both).
+  background-image: var(--hero-img);
+  @media (min-width: 1024px) { background-image: var(--hero-img-lg); }
   background-size: cover;
-  background-position: center;
+  // Optional per-project crop: front matter `hero-position` / `hero-position-portrait`.
+  background-position: var(--hero-pos, center);
+  @media (orientation: portrait) { background-position: var(--hero-pos-portrait, var(--hero-pos, center)); }
   box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, .12);
   transition: opacity .6s $cubic;
 }
@@ -39,6 +44,8 @@ $rule: #333;
 .project-hero__title {
   position: absolute;
   left: 50%; top: 53%;
+  // Optional per-project `hero-title-top` (landscape only) moves the title off a face.
+  @media (orientation: landscape) { top: var(--hero-title-top, 53%); }
   transform: translate(-50%, -50%);
   width: 100%;
   text-align: center;

@@ -66,7 +66,7 @@
         li.className = 'menu-item';
         var showThumb = window.innerWidth < 1024;
         li.innerHTML =
-          '<div class="menu-item__bgimage" data-bg="' + item.root + 'preview-1600.jpg"></div>' +
+          '<div class="menu-item__bgimage" data-bg="' + item.root + (showThumb ? 'preview-1600.jpg' : 'preview-2400.jpg') + '"></div>' +
           '<a href="' + item.permalink + '">' +
             (showThumb ? '<img class="menu-item__image" src="' + item.root + 'preview-800.jpg" alt="" loading="lazy" width="800" height="533">' : '') +
             '<h2>' + item.title + '</h2>' +

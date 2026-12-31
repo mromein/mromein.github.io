@@ -5,8 +5,10 @@ title: "MILKMAN ZERO"
 created: "2026"
 medium: "Theater | Text Adventure"
 root: "/assets/01_projects/milkman_zero/"
+hero-title-top: "68%"
+hero-position-portrait: "70% center"
 hero-link:
-  url: https://matt-romein.com/tickets
+  url: https://theatermitu.ticketspice.com/utr-milkmanzero
   label: Tickets
 show_banner: true
 
@@ -21,8 +23,11 @@ collaborators:
     role: Lighting + Set Design
     url: https://katemcgee.xyz
   - person: Ryan Gamblin
-    role: Sound Design
+    role: Sound Design + Original Music
     url: https://ryangamblin.com
+  - person: Steve Cuiffo
+    role: Illusion Design
+    url: https://secretarts.org
   - person: Sad Soft Caves
     role: Producer
   - person: Leah Plante-Wiener
@@ -41,11 +46,15 @@ collaborators:
     url: https://jameslabella.com
   - person: Oren Shoham
     role: Coding Consultant
+  - person: Walter Wlodarczyk
+    role: Photography
 
 showings:
+  - text: Under the Radar Festival, Mitu580, Brooklyn ~ 2027
+    url: https://utrfest.org/program/milkman-zero
   - text: Mitu580, Brooklyn (world premiere) ~ 2026
-  - text: IDFA DocLab, Amsterdam ~ 2025
-  - text: CATCH at The Invisible Dog ~ 2025
+  - text: IDFA DocLab, Amsterdam (WIP) ~ 2025
+  - text: CATCH at The Invisible Dog (WIP) ~ 2025
     url: https://catchseries.org/
 
 support:
@@ -67,4 +76,8 @@ documentation:
   - "03.jpg"
   - "04.jpg"
   - "05.jpg"
+  - "06.jpg"
+  - "07.jpg"
+  - "08.jpg"
+  - "09.jpg"
 ---
